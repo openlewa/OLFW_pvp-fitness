@@ -1,0 +1,14 @@
+Config = {}
+Config.StartConstitution = 25
+Config.MaxConstitution = 100
+Config.GoalReward = 4
+Config.RunMeters = 1000
+Config.DriveMeters = 5000
+Config.ShootHits = 40
+Config.SwimMeters = 50
+Config.DiveSeconds = 60
+Config.ReportSeconds = 2
+Config.MaxReportMeters = 80
+Config.MaxReportHits = 4
+Config.MaxReportDiveSeconds = 4
+Config.RecoilReductionAtMax = 0.15
